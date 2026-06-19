@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+models/*
+!models/best_model.joblib
+!models/metrics.json
+!models/model_registry.json
+data/raw/*.csv

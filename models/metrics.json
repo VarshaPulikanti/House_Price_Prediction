@@ -1,0 +1,57 @@
+{
+  "selected_model": "hist_gradient_boosting_tuned",
+  "selection_cv_rmse": 0.4762,
+  "cross_validation": {
+    "ridge": {
+      "baseline_cv_rmse": 0.6817,
+      "tuned_cv_rmse": null,
+      "best_params": {}
+    },
+    "random_forest": {
+      "baseline_cv_rmse": 0.5156,
+      "tuned_cv_rmse": 0.5138,
+      "best_params": {
+        "model__n_estimators": 420,
+        "model__min_samples_leaf": 2,
+        "model__max_features": 0.8,
+        "model__max_depth": 18
+      }
+    },
+    "extra_trees": {
+      "baseline_cv_rmse": 0.5182,
+      "tuned_cv_rmse": null,
+      "best_params": {}
+    },
+    "gradient_boosting": {
+      "baseline_cv_rmse": 0.5189,
+      "tuned_cv_rmse": null,
+      "best_params": {}
+    },
+    "hist_gradient_boosting": {
+      "baseline_cv_rmse": 0.4912,
+      "tuned_cv_rmse": 0.4762,
+      "best_params": {
+        "model__min_samples_leaf": 10,
+        "model__max_leaf_nodes": 63,
+        "model__max_bins": 127,
+        "model__learning_rate": 0.07,
+        "model__l2_regularization": 0.05
+      }
+    }
+  },
+  "train": {
+    "r2": 0.9075,
+    "rmse": 0.3521,
+    "mae": 0.245
+  },
+  "validation": {
+    "r2": 0.822,
+    "rmse": 0.4816,
+    "mae": 0.3169
+  },
+  "test": {
+    "r2": 0.8514,
+    "rmse": 0.4432,
+    "mae": 0.2992
+  }
+}
