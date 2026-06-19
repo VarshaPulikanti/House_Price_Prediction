@@ -4,17 +4,12 @@ import streamlit as st
 
 from src.config import METRICS_PATH, MODEL_REGISTRY_PATH
 from src.predict import predict_price
-from src.train import train_model
 
 st.set_page_config(page_title="House Price Predictor", layout="centered")
 st.title("California Housing Price Prediction")
 
 with st.sidebar:
     st.header("Model")
-    if st.button("Train / Retrain Model"):
-        metrics = train_model()
-        st.success("Model trained and saved in models/")
-        st.json(metrics)
 
     if MODEL_REGISTRY_PATH.exists():
         st.subheader("Model Benchmark (CV RMSE)")
@@ -51,4 +46,4 @@ if st.button("Predict House Price"):
         prediction = predict_price(features)
         st.success(f"Predicted median house value: ${prediction * 100000:,.0f}")
     except FileNotFoundError:
-        st.error("Model is missing. Train the model from the sidebar first.")
+        st.error("Model is missing. Train the model locally with python main.py.")
