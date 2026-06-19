@@ -2,6 +2,8 @@
 
 A production-style machine learning pipeline that predicts California median house prices from neighborhood features.
 
+**Live demo:** [Streamlit app](https://housepriceprediction-vd9knxhv8ej2gqv6boahep.streamlit.app/)
+
 It includes:
 - Real dataset ingestion from `sklearn.datasets.fetch_california_housing`
 - Feature engineering (8 raw inputs → 15 model features)
